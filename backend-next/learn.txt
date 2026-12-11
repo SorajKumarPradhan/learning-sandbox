@@ -1,0 +1,6 @@
+learn about 
+how to do routing in next js
+how to do a db call using prisma 
+how to navigate page through useRouter 
+build a small sign up page using next js
+thaats for today
