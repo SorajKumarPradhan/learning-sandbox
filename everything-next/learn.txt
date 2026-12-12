@@ -1,0 +1,4 @@
+-learn about server actions 
+-integrate prisma db inside next js bit to learn more
+-learn about how to get body headers and params
+-this is for today
