@@ -1,6 +1,9 @@
 FROM oven/bun:latest
 WORKDIR /app
-COPY . .
-RUN bun i
+COPY package* .
+COPY ./prisma .
+RUN bun i 
 RUN bunx prisma@7 generate
+COPY . .
+
 CMD ["bun","index.ts"]
