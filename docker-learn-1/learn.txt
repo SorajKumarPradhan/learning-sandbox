@@ -1,0 +1,3 @@
+learn about docker volumes and network
+-we use docker volume for persistant data even when we restart a container data will be same 
+-we use volumes so that container can talk with each other ...bcz containers run in a isolated environment
