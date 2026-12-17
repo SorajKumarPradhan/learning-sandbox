@@ -1,0 +1,19 @@
+FROM oven/bun:latest
+
+WORKDIR /app
+
+# 1. Copy dependency files first for optimal layer caching
+COPY package.json bun.lock* .
+COPY prisma ./prisma 
+COPY prisma7.config.ts* .
+
+# 2. Install dependencies & generate Prisma client
+RUN bun install 
+RUN bunx prisma generate
+
+# 3. Copy the rest of your application code
+COPY . .
+
+EXPOSE 3000
+CMD ["bun", "index.ts"]
+
