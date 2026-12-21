@@ -1,0 +1,9 @@
+learn about monorepo
+-then learn about turborepo
+-turborepo is not exactly a monorepo framework
+-set up turbo repo 
+-turbo repo is buil system orchestrator
+-set up empty turbo project -bunx create-turbo@latest
+-learn about 5 important folders
+-2 are end user folder-web & docs
+-3 are helper folder packages/eslint/tsconfig/ui-components
