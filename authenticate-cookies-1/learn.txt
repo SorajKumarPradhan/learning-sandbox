@@ -1,0 +1,5 @@
+-learn about authentication using cookies why not to use localStorage
+-how it prevents csrf attack (cross site request forgery)
+-how to allow only selected sites  makes it more usefull
+-samesite-none-strict-lax
+-lax only allow get request from different websites otherwise it work like strict
